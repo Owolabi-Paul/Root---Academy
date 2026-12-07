@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Root Academy | Learn a New Language</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f6;
+    color: #202b27;
+    line-height: 1.6;
+}
+
+header {
+    background: #123c32;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: #064e3b;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 20%;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.language-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 15px;
+}
+
+.language-card {
+    overflow: hidden;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #a5d6a7;
+}
+
+.hero {
+    background: linear-gradient(135deg, #123c32, #24745a);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 17px;
+    color: #e0eee7;
+}
+
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 0 20px;
+}
+
+.about h2,
+.languages h2 {
+    color: #174c3b;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.languages {
+    padding: 40px 8% 75px;
+    text-align: center;
+}
+
+.language-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.language-card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: transform 0.2s;
+}
+
+.language-card:hover {
+    transform: translateY(-5px);
+}
+
+.language-card .symbol {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.language-card h3 {
+    color: #174c3b;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.language-card p {
+    font-size: 14px;
+    color: #68756e;
+    margin-bottom: 20px;
+}
+
+.language-card a {
+    display: inline-block;
+    background: #176344;
+    color: white;
+    text-decoration: none;
+    padding: 11px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.language-card a:hover {
+    background: #104530;
+}
+
+footer {
+    background: #123c32;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+}
+
+footer span {
+    color: #a5d6a7;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    header {
+        padding: 18px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.jpeg" alt="Root Academy Logo">
+        <span>Root Academy</span>
+    </div>
+
+
+</header>
+
+<section class="hero">
+    <h1>Discover the Beauty of Languages</h1>
+    <p>
+        Learn, connect and explore new languages with Root Academy.
+        Start your language-learning journey today!
+    </p>
+</section>
+
+<section class="about">
+    <h2>About Root Academy</h2>
+
+    <p>
+        Root Academy is committed to making language learning
+        accessible and engaging. Through learning resources and
+        educational materials, we encourage people to discover
+        new languages, develop communication skills and appreciate
+        the richness of different cultures.
+    </p>
+
+    <p style="margin-top:15px;">
+        Whether you are a beginner or looking to improve your
+        understanding, Root Academy provides a starting point
+        for your learning journey.
+    </p>
+</section>
+
+<section class="languages">
+
+    <h2>Choose Your Language</h2>
+
+    <p>Explore our available language learning resources.</p>
+
+    <div class="language-grid">
+
+    <!-- YORUBA -->
+    <div class="language-card">
+        <img src="images/Yoruba.png" alt="Yoruba culture">
+        <h3>Yoruba</h3>
+        <p>Explore Yoruba language learning materials.</p>
+        <a href="https://t.me/RootsacademyYoruba"
+           target="_blank" rel="noopener noreferrer">Learn More →</a>
+    </div>
+
+    <!-- IGBO -->
+    <div class="language-card">
+        <img src="images/igbo.jpeg" alt="Igbo culture">
+        <h3>Igbo</h3>
+        <p>Explore Igbo language learning materials.</p>
+        <a href="https://t.me/Rootsacademyigbo"
+           target="_blank" rel="noopener noreferrer">Learn More →</a>
+    </div>
+
+    <!-- HAUSA -->
+    <div class="language-card">
+        <img src="images/hausa.jpg" alt="Hausa culture">
+        <h3>Hausa</h3>
+        <p>Explore Hausa language learning materials.</p>
+        <a href="https://t.me/Rootsacademyhausa"
+           target="_blank" rel="noopener noreferrer">Learn More →</a>
+    </div>
+
+    <!-- FRENCH -->
+    <div class="language-card">
+        <img src="images/french.jpg" alt="French culture">
+        <h3>French</h3>
+        <p>Explore French language learning materials.</p>
+        <a href="https://t.me/Rootsacademyfrench"
+           target="_blank" rel="noopener noreferrer">Learn More →</a>
+    </div>
+
+    <!-- IBIBIO -->
+    <div class="language-card">
+        <img src="images/ibibio.jpg" alt="Ibibio culture">
+        <h3>Ibibio</h3>
+        <p>Explore Ibibio language learning materials.</p>
+        <a href="https://t.me/RootsacademyIbibio"
+           target="_blank" rel="noopener noreferrer">Learn More →</a>
+    </div>
+
+</div>
+
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <span>Root Academy</span>. All Rights Reserved.</p>
+    <p>Learn. Connect. Preserve.</p>
+</footer>
+
+</body>
+</html>
